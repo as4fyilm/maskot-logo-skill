@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220"><defs><clipPath id="r1"><rect width="220" height="220" rx="48" ry="48"/></clipPath></defs><g clip-path="url(#r1)"><rect width="220" height="220" fill="#0E5C63"/>
+      <g>
+        <circle cx="72" cy="96" r="20" fill="#16C2C2"/><circle cx="148" cy="96" r="20" fill="#16C2C2"/>
+        <ellipse cx="110" cy="150" rx="82" ry="86" fill="#16C2C2"/>
+        <ellipse cx="110" cy="165" rx="50" ry="58" fill="#0E8F8A"/>
+        <circle cx="84" cy="128" r="26" fill="#F3F7F6"/><circle cx="136" cy="128" r="26" fill="#F3F7F6"/>
+        <circle cx="86" cy="130" r="11" fill="#0A3B3E"/><circle cx="134" cy="130" r="11" fill="#0A3B3E"/>
+        <path d="M110 148 q10 12 0 20 q-10 -8 0 -20Z" fill="#0E8F8A"/>
+      </g></g></svg>

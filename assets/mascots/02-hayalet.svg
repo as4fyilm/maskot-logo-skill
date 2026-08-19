@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220"><defs><clipPath id="r2"><rect width="220" height="220" rx="48" ry="48"/></clipPath></defs><g clip-path="url(#r2)"><rect width="220" height="220" fill="#0B1220"/>
+      <g>
+        <path d="M40 160 q0 -78 70 -78 q70 0 70 78 l0 44 q-14 -16 -24 0 q-11 16 -22 0 q-11 -16 -24 0 q-13 16 -24 0 q-11 -16 -22 0Z" fill="#F2C14E"/>
+        <circle cx="88" cy="130" r="12" fill="#2A2411"/><circle cx="132" cy="130" r="12" fill="#2A2411"/>
+        <ellipse cx="110" cy="158" rx="10" ry="7" fill="#C7CCD6"/>
+      </g></g></svg>
